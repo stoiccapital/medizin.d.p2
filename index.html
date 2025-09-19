@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicine Reminder</title>
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/pages.css">
+</head>
+<body>
+    <div class="app">
+        <header class="app-header">
+            <div class="container">
+                <h1 class="app-title">Medicine Reminder</h1>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <div class="container">
+                <div class="mode-toggle">
+                    <button class="mode-btn active" onclick="switchMode('patient')">Patient View</button>
+                    <button class="mode-btn" onclick="switchMode('doctor')">Doctor Mode</button>
+                </div>
+
+                <div id="patient-view">
+                    <div class="patient-header">
+                        <h1>Medicine Plan</h1>
+                        <div class="patient-info">
+                            <h2>Jane Doe</h2>
+                            <p class="patient-dob">Date of Birth: April 12, 1990</p>
+                        </div>
+                    </div>
+
+                    <div class="plan-overview">
+                        <h2>H. pylori Eradication (14 days)</h2>
+                        <div class="plan-dates">
+                            <p><strong>Start Date:</strong> January 20, 2025</p>
+                            <p><strong>End Date:</strong> February 2, 2025</p>
+                            <p><strong>Duration:</strong> 14 days</p>
+                        </div>
+                        <div class="plan-notes">
+                            <p><strong>Notes:</strong> Avoid alcohol; take with food unless stated.</p>
+                        </div>
+                    </div>
+
+                    <div class="today-schedule">
+                        <h2>Today at a Glance</h2>
+                        <p class="schedule-date">September 19, 2025</p>
+                        <div class="scheduled-medications">
+                            <h3>Scheduled Medications</h3>
+                            <div class="schedule-list">
+                                <div class="schedule-item">
+                                    <div class="schedule-time">8:00 AM</div>
+                                    <div class="schedule-details">
+                                        <div class="med-name">Amoxicillin</div>
+                                        <div class="med-dose">1g PO</div>
+                                        <div class="timing-notes">With food</div>
+                                        <div class="extra-instructions">Complete full course.</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item">
+                                    <div class="schedule-time">8:00 AM</div>
+                                    <div class="schedule-details">
+                                        <div class="med-name">Clarithromycin</div>
+                                        <div class="med-dose">500mg PO</div>
+                                        <div class="timing-notes">With food</div>
+                                        <div class="extra-instructions">May cause metallic taste.</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item">
+                                    <div class="schedule-time">8:00 AM</div>
+                                    <div class="schedule-details">
+                                        <div class="med-name">Omeprazole</div>
+                                        <div class="med-dose">20mg PO</div>
+                                        <div class="timing-notes">Before meals</div>
+                                        <div class="extra-instructions">Take 30 minutes before eating.</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item">
+                                    <div class="schedule-time">8:00 PM</div>
+                                    <div class="schedule-details">
+                                        <div class="med-name">Amoxicillin</div>
+                                        <div class="med-dose">1g PO</div>
+                                        <div class="timing-notes">With food</div>
+                                        <div class="extra-instructions">Complete full course.</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item">
+                                    <div class="schedule-time">8:00 PM</div>
+                                    <div class="schedule-details">
+                                        <div class="med-name">Clarithromycin</div>
+                                        <div class="med-dose">500mg PO</div>
+                                        <div class="timing-notes">With food</div>
+                                        <div class="extra-instructions">May cause metallic taste.</div>
+                                    </div>
+                                </div>
+                                <div class="schedule-item">
+                                    <div class="schedule-time">8:00 PM</div>
+                                    <div class="schedule-details">
+                                        <div class="med-name">Omeprazole</div>
+                                        <div class="med-dose">20mg PO</div>
+                                        <div class="timing-notes">Before meals</div>
+                                        <div class="extra-instructions">Take 30 minutes before eating.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="full-regimen">
+                        <h2>Full Regimen</h2>
+                        <div class="regimen-steps">
+                            <div class="regimen-step">
+                                <h3>Step 1</h3>
+                                <div class="step-medications">
+                                    <div class="medication-card">
+                                        <div class="med-header">
+                                            <h4>Amoxicillin</h4>
+                                            <span class="med-frequency">BID</span>
+                                        </div>
+                                        <div class="med-details">
+                                            <div class="med-dose">1g PO</div>
+                                            <div class="med-dates">
+                                                <div class="date-range"><span class="date-label">Start:</span> January 20, 2025</div>
+                                                <div class="date-range"><span class="date-label">End:</span> February 2, 2025</div>
+                                                <div class="duration"><span class="date-label">Duration:</span> 14 days</div>
+                                            </div>
+                                            <div class="timing-notes"><span class="label">Timing:</span> With food</div>
+                                            <div class="extra-instructions"><span class="label">Instructions:</span> Complete full course.</div>
+                                        </div>
+                                    </div>
+                                    <div class="medication-card">
+                                        <div class="med-header">
+                                            <h4>Clarithromycin</h4>
+                                            <span class="med-frequency">BID</span>
+                                        </div>
+                                        <div class="med-details">
+                                            <div class="med-dose">500mg PO</div>
+                                            <div class="med-dates">
+                                                <div class="date-range"><span class="date-label">Start:</span> January 20, 2025</div>
+                                                <div class="date-range"><span class="date-label">End:</span> February 2, 2025</div>
+                                                <div class="duration"><span class="date-label">Duration:</span> 14 days</div>
+                                            </div>
+                                            <div class="timing-notes"><span class="label">Timing:</span> With food</div>
+                                            <div class="extra-instructions"><span class="label">Instructions:</span> May cause metallic taste.</div>
+                                        </div>
+                                    </div>
+                                    <div class="medication-card">
+                                        <div class="med-header">
+                                            <h4>Omeprazole</h4>
+                                            <span class="med-frequency">BID</span>
+                                        </div>
+                                        <div class="med-details">
+                                            <div class="med-dose">20mg PO</div>
+                                            <div class="med-dates">
+                                                <div class="date-range"><span class="date-label">Start:</span> January 20, 2025</div>
+                                                <div class="date-range"><span class="date-label">End:</span> February 2, 2025</div>
+                                                <div class="duration"><span class="date-label">Duration:</span> 14 days</div>
+                                            </div>
+                                            <div class="timing-notes"><span class="label">Timing:</span> Before meals</div>
+                                            <div class="extra-instructions"><span class="label">Instructions:</span> Take 30 minutes before eating.</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="warnings-section">
+                        <h2>⚠️ Important Warnings</h2>
+                        <div class="warnings-list">
+                            <div class="warning-item">
+                                <div class="warning-icon">⚠️</div>
+                                <div class="warning-text">Report rash or breathing difficulties immediately.</div>
+                            </div>
+                            <div class="warning-item">
+                                <div class="warning-icon">⚠️</div>
+                                <div class="warning-text">Avoid alcohol during treatment.</div>
+                            </div>
+                            <div class="warning-item">
+                                <div class="warning-icon">⚠️</div>
+                                <div class="warning-text">Take all medications as prescribed to prevent antibiotic resistance.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="doctor-form" style="display: none;">
+                    <div class="form-section">
+                        <h2>Patient Information</h2>
+                        <div class="form-row">
+                            <label for="patient-name">Full Name *</label>
+                            <input type="text" id="patient-name" value="Jane Doe" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="patient-dob">Date of Birth *</label>
+                            <input type="date" id="patient-dob" value="1990-04-12" required>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h2>Plan Information</h2>
+                        <div class="form-row">
+                            <label for="plan-title">Plan Title *</label>
+                            <input type="text" id="plan-title" value="H. pylori Eradication (14 days)" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="plan-start-date">Start Date *</label>
+                            <input type="date" id="plan-start-date" value="2025-01-20" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="plan-duration">Duration (days) *</label>
+                            <input type="number" id="plan-duration" value="14" min="1" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="plan-notes">Plan Notes</label>
+                            <textarea id="plan-notes" rows="3">Avoid alcohol; take with food unless stated.</textarea>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary" onclick="savePlan()">Save Plan</button>
+                        <button type="button" class="btn btn-secondary" onclick="exportPlan()">Export JSON</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <div class="container">
+                <p class="footer-text">Medicine Reminder App - Built with accessibility in mind</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function switchMode(mode) {
+            const patientView = document.getElementById('patient-view');
+            const doctorForm = document.getElementById('doctor-form');
+            const buttons = document.querySelectorAll('.mode-btn');
+            
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            if (mode === 'patient') {
+                patientView.style.display = 'block';
+                doctorForm.style.display = 'none';
+            } else {
+                patientView.style.display = 'none';
+                doctorForm.style.display = 'block';
+            }
+        }
+        
+        function savePlan() {
+            alert('Plan saved! (This is a demo version)');
+        }
+        
+        function exportPlan() {
+            alert('Exporting plan... (This is a demo version)');
+        }
+    </script>
+</body>
+</html>
